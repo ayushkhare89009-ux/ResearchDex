@@ -1,0 +1,11 @@
+[
+  "tests/test_auth.py::test_auth_end_to_end_and_security_flow",
+  "tests/test_auth.py::test_auth_end_to_end_flow",
+  "tests/test_auth.py::test_cors_preflight_allows_frontend_origin",
+  "tests/test_auth.py::test_health_check_database_connected",
+  "tests/test_auth.py::test_production_rejects_default_jwt_secret",
+  "tests/test_auth.py::test_pydantic_validation_errors",
+  "tests/test_auth.py::test_routes_registered",
+  "tests/test_projects_and_papers.py::test_project_creation_multi_pdf_upload_validation_and_ownership",
+  "tests/test_projects_and_papers.py::test_projects_and_papers_require_auth"
+]

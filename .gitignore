@@ -1,2 +1,27 @@
-# Created by venv; see https://docs.python.org/3/library/venv.html
-*
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+
+# Database / local data
+postgres_data/
+redis_data/
+storage/
+backend/storage/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
