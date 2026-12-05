@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f5f3ed;
+  --surface: #fffefa;
+  --surface2: #eeece4;
+  --text: #252a28;
+  --muted: #747a74;
+  --line: #deded5;
+  --green: #183c35;
+  --green2: #28584e;
+  --sand: #d9cdb5;
+  --purple: #8270b8;
+  --shadow: 0 12px 35px rgba(26, 42, 35, 0.07);
+}
+
+[data-theme="dark"] {
+  --bg: #111b19;
+  --surface: #1b2925;
+  --surface2: #22332e;
+  --text: #e9e7df;
+  --muted: #a2aaa3;
+  --line: #34443d;
+  --green: #9bc4ad;
+  --green2: #b5d7c3;
+  --sand: #d9cdb5;
+  --purple: #a18bd8;
+  --shadow: 0 14px 38px rgba(0, 0, 0, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.rd-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.rd-btn-primary {
+  background-color: var(--green);
+  color: #ffffff;
+  border: 1px solid var(--green);
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+
+[data-theme="dark"] .rd-btn-primary {
+  color: #111b19;
+}
+
+.rd-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.rd-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
